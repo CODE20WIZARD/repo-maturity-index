@@ -1,12 +1,12 @@
 # The maturity model is the highest-stakes surface in this repo — any PR touching a
 # check's logic/points, the dimension totals, or the level thresholds
-# routes for review here automatically. See CONTRIBUTING.md#adding-or-changing-a-check.
-/packages/cli/src/checks/       @paladini
-/packages/cli/src/score.ts      @paladini
-/docs/guide/maturity-model.md   @paladini
-/docs/guide/measure-and-improve.md @paladini
-/fixtures/                      @paladini
+# routes for review here automatically. See the check catalog in the guide (https://code20wizard.github.io/repo-maturity-index/guide/measure-and-improve#the-check-catalog).
+/packages/cli/src/checks/       @CODE20WIZARD
+/packages/cli/src/score.ts      @CODE20WIZARD
+/docs/guide/maturity-model.md   @CODE20WIZARD
+/docs/guide/measure-and-improve.md @CODE20WIZARD
+/fixtures/                      @CODE20WIZARD
 
 # Release/publishing surface — changes here affect all three registries.
-/.github/workflows/release.yml  @paladini
-/RELEASING.md                   @paladini
+/.github/workflows/release.yml  @CODE20WIZARD
+/README.md                      @CODE20WIZARD

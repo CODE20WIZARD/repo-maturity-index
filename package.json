@@ -45,10 +45,11 @@
   "engines": {
     "node": ">=18"
   },
+  "homepage": "https://code20wizard.github.io/repo-maturity-index/",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/paladini/harness-score.git"
+    "url": "https://github.com/CODE20WIZARD/repo-maturity-index.git"
   },
   "overrides": {
     "vitepress": {

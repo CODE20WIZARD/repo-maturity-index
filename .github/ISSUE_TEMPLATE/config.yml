@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Security vulnerability
-    url: https://github.com/paladini/harness-score/security/policy
-    about: Please report security issues privately — see SECURITY.md, don't file a public issue.
+    url: https://github.com/CODE20WIZARD/repo-maturity-index/security/policy
+    about: Please report security issues privately — report it privately through GitHub security advisories instead of filing a public issue.
   - name: Guide / documentation
-    url: https://paladini.github.io/harness-score/
+    url: https://code20wizard.github.io/repo-maturity-index/
     about: Read the maturity model and check catalog before opening a question — most "why did I lose points" questions are answered there.

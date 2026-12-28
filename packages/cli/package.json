@@ -55,10 +55,10 @@
   ],
   "author": "Fernando Paladini",
   "license": "MIT",
-  "homepage": "https://paladini.github.io/harness-score/",
+  "homepage": "https://code20wizard.github.io/repo-maturity-index/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/paladini/harness-score.git",
+    "url": "git+https://github.com/CODE20WIZARD/repo-maturity-index.git",
     "directory": "packages/cli"
   },
   "engines": {

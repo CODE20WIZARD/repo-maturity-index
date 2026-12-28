@@ -4,12 +4,12 @@
   "title": "Harness Score",
   "description": "Score how ready a repo is for AI coding agents: level, top fixes and rechecks. Read-only, local.",
   "repository": {
-    "url": "https://github.com/paladini/harness-score",
+    "url": "https://github.com/CODE20WIZARD/repo-maturity-index",
     "source": "github",
     "subfolder": "packages/cli"
   },
   "version": "1.22.0",
-  "websiteUrl": "https://paladini.github.io/harness-score/guide/mcp-server",
+  "websiteUrl": "https://code20wizard.github.io/repo-maturity-index/guide/mcp-server",
   "packages": [
     {
       "registryType": "npm",

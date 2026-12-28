@@ -1,8 +1,8 @@
 import { defineConfig, type HeadConfig } from 'vitepress';
 import { hreflangPath, LOCALES, localeFromRelativePath, neutralPagePath } from './theme/i18n/localePath';
 
-const SITE = 'https://paladini.github.io/harness-score';
-const BASE = '/harness-score/';
+const SITE = 'https://code20wizard.github.io/repo-maturity-index';
+const BASE = '/repo-maturity-index/';
 const TRY = `${SITE}/try/`;
 const SHOWCASE = 'https://paladini.io/harness-maturity-showcase/';
 const FOOTER_COPYRIGHT =
@@ -99,7 +99,7 @@ const sharedTheme = {
   logo: '/logo.svg',
   logoLink: BASE,
   siteTitle: '<span class="hs-product-wordmark"><b>harness</b><i>score</i></span>',
-  socialLinks: [{ icon: 'github', link: 'https://github.com/paladini/harness-score' }],
+  socialLinks: [{ icon: 'github', link: 'https://github.com/CODE20WIZARD/repo-maturity-index' }],
   search: { provider: 'local' as const },
   outline: { level: [2, 3] as [number, number] },
 };

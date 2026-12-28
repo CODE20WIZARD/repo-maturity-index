@@ -8,7 +8,7 @@ body:
         Check changes are the highest-leverage contribution this project
         takes, and the one most likely to need agreement before a PR — they
         change what every existing repository scores. See
-        [CONTRIBUTING.md#adding-or-changing-a-check](../../CONTRIBUTING.md#adding-or-changing-a-check)
+        [the check catalog](https://code20wizard.github.io/repo-maturity-index/guide/measure-and-improve#the-check-catalog)
         for what a check-changing PR needs to include.
 
         Check IDs (`CTX-01`, `SNS-03`, …) are public API: an edit can change
