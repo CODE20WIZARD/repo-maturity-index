@@ -17,7 +17,7 @@
   <a href="https://www.npmjs.com/package/harness-score"><img alt="npm" src="https://img.shields.io/npm/v/harness-score"></a>
   <a href="https://code20wizard.github.io/repo-maturity-index/"><img alt="docs" src="https://img.shields.io/badge/docs-guide-blue"></a>
   <img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-green">
-  <img alt="node >=18" src="https://img.shields.io/badge/node-%3E%3D18-339933">
+  <img alt="node &gt;=18" src="https://img.shields.io/badge/node-%3E%3D18-339933">
   <a href="https://github.com/CODE20WIZARD/repo-maturity-index/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/CODE20WIZARD/repo-maturity-index?style=flat"></a>
 </p>
 
